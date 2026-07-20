@@ -23,18 +23,18 @@ int main(){
      break;
 
      case  '-':
-     cout<<"Addition is: "<<a-b;
+     cout<<"Substraction is: "<<a-b;
      break;
 
 
      case '*':
-     cout<<"Addition is: "<<a*b;
+     cout<<"Multiplication is: "<<a*b;
      break;
 
 
      case '/':
-     if(b = 0){
-       cout<<"Addition is: "<<a/b;
+     if(b != 0){
+       cout<<"Division is: "<<a/b;
      }else{
       cout<<"Number cannot divide by zero!!";
      }
